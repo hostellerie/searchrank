@@ -346,7 +346,7 @@ function SEARCHRANK_makeMenu()
 */
 function SEARCHRANK_showLog()
 {
-   global $_TABLES, $LANG_SEARCHRANK_1, $_SR_CONF, $_CONF, $LANG32, $LANG_ADMIN;
+   global $_TABLES, $LANG_SEARCHRANK_1, $_SR_CONF, $_CONF;
 
     // Clamp pagination settings to avoid division by zero and SQL injection.
     $perPage = isset($_SR_CONF['itemsperpage']) ? (int) $_SR_CONF['itemsperpage'] : 20;

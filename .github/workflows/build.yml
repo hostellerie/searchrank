@@ -33,8 +33,7 @@ jobs:
       - name: English locale and admin contract
         run: |
           php -r '
-            $LANG09 = array(70 => "No results");
-            $LANG32 = array(9 => "Upgrade required");
+
             require "language/english.php";
             $plain = $LANG_SEARCHRANK_1;
             require "language/english_utf-8.php";

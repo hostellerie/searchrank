@@ -162,6 +162,6 @@ PostgreSQL support is deliberately removed in 1.2.4. SQL installation and upgrad
 - https://github.com/hostellerie/memorandum/blob/main/seo-measurement-interoperability-guide.md
 
 ## 1.4.1 — Geeklog installer compatibility
-- [x] Guard core translation accesses and declare plugin translations global in every bundled locale.
+- [x] Remove core translation dependencies and declare plugin translations global in every bundled locale.
 - [x] Add isolated language scope regression checks to CI.
 - [ ] Validate full Geeklog 2.2.2 → 2.2.3 upgrade on the reduced database copy and verify plugin upgrade completion and preserved history.

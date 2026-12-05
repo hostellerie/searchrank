@@ -35,12 +35,6 @@
 * @package SearchWordRanking
 */
 
-/**
-* Import Geeklog plugin messages for reuse
-*
-* @global array $LANG32
-*/
-global $LANG32, $LANG09;
 // The installer can include this file from function scope.
 global $LANG_SEARCHRANK_1, $PLG_searchrank_MESSAGE3002;
 global $LANG_configsections, $LANG_confignames, $LANG_configsubgroups;
@@ -56,7 +50,7 @@ global $LANG_tab, $LANG_fs, $LANG_configselects;
 $LANG_SEARCHRANK_1 = array(
     'plugin_name' => 'Ordem da Pesquisa de Palavras',
     'title' => 'Mais Pesquisados',
-    'noresults' => isset($LANG09[70]) ? $LANG09[70] : 'Nao disponivel ...',
+    'noresults' => 'Nao disponivel ...',
     'clear_link' => 'Limpar Registro da Pesquisa',
     'conf_link' => 'Editar Configurações',
     'viewlog_link' => 'Exibir o Registo de Pesquisa',
@@ -77,7 +71,7 @@ $LANG_SEARCHRANK_1 = array(
 );
 
 // Messages for the plugin upgrade
-$PLG_searchrank_MESSAGE3002 = isset($LANG32[9]) ? $LANG32[9] : 'Este plugin requer uma versao mais recente do Geeklog.';
+$PLG_searchrank_MESSAGE3002 = 'Este plugin requer uma versao mais recente do Geeklog.';
 
 
 // Localization of the Admin Configuration UI

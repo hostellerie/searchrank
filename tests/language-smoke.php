@@ -20,6 +20,9 @@ function checkLocale($condition, $message)
 $files = glob(__DIR__ . '/../language/*.php');
 checkLocale(count($files) >= 12, 'Expected all bundled locales');
 foreach ($files as $path) {
+    // Locale resources must not reference numbered core language arrays.
+    checkLocale(!preg_match('/\$LANG[0-9]+\b/', file_get_contents($path)), $path . ': core language dependency');
+    $expected = null;
     foreach (array(false, true) as $coreLoaded) {
         foreach (array('LANG09', 'LANG32', 'LANG_SEARCHRANK_1',
             'PLG_searchrank_MESSAGE3002', 'LANG_configsections',
@@ -39,9 +42,13 @@ foreach ($files as $path) {
             'LANG_configsubgroups', 'LANG_tab', 'LANG_fs', 'LANG_configselects') as $name) {
             checkLocale(isset($GLOBALS[$name]['searchrank']), $path . ': missing ' . $name);
         }
-        if ($coreLoaded) {
-            checkLocale($GLOBALS['LANG_SEARCHRANK_1']['noresults'] === 'Core no results', $path . ': core translation not preserved');
-            checkLocale($GLOBALS['PLG_searchrank_MESSAGE3002'] === 'Core upgrade message', $path . ': core message not preserved');
+        $actual = array($GLOBALS['LANG_SEARCHRANK_1'], $GLOBALS['PLG_searchrank_MESSAGE3002']);
+        if (!$coreLoaded) {
+            $expected = $actual;
+        } else {
+            checkLocale($actual === $expected, $path . ': core translations changed plugin messages');
+            checkLocale($GLOBALS['LANG09'] === array(70 => 'Core no results'), $path . ': core LANG09 modified');
+            checkLocale($GLOBALS['LANG32'] === array(9 => 'Core upgrade message'), $path . ': core LANG32 modified');
         }
     }
 }

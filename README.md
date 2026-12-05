@@ -136,4 +136,4 @@ Both `admin/css/admin.css` and `admin/css/block.css` use deterministic `?v=1.4.1
 
 ### 1.4.1 installer compatibility
 
-All bundled locales now tolerate missing Geeklog core translations and publish plugin language/configuration variables globally even when included from a function. No database schema or history changes are needed. Run `php tests/language-smoke.php`; full Geeklog 2.2.2 → 2.2.3 upgrade acceptance is still pending.
+All bundled locales own their messages independently of numbered Geeklog core language arrays and publish plugin language/configuration variables globally even when included from a function. No database schema or history changes are needed. Run `php tests/language-smoke.php`; full Geeklog 2.2.2 → 2.2.3 upgrade acceptance is still pending.
