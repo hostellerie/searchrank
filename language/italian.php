@@ -41,6 +41,10 @@
 * @global array $LANG32
 */
 global $LANG32, $LANG09;
+// The installer can include this file from function scope.
+global $LANG_SEARCHRANK_1, $PLG_searchrank_MESSAGE3002;
+global $LANG_configsections, $LANG_confignames, $LANG_configsubgroups;
+global $LANG_tab, $LANG_fs, $LANG_configselects;
 
 // +---------------------------------------------------------------------------+
 // | Array Format:                                                             |
@@ -51,13 +55,13 @@ global $LANG32, $LANG09;
 
 $LANG_SEARCHRANK_1 = array(
     'plugin_name' => 'Classifica dei Termini di Ricerca',
-    'title' => 'I più ricercati',
-    'noresults' => $LANG09[70],
+    'title' => 'I piÃ¹ ricercati',
+    'noresults' => isset($LANG09[70]) ? $LANG09[70] : 'Non disponibile ...',
     'clear_link' => 'Svuota la Lista della Ricerche',
     'conf_link' => 'Modifica impostazioni',
     'viewlog_link' => 'Visualizza la Lista delle Ricerche',
     'clear_confirm' => 'Veramente Svuotare la Lista della Ricerche?',
-    'clear_msg' => 'La Lista della Ricerche é Stata Svuotata',
+    'clear_msg' => 'La Lista della Ricerche Ã© Stata Svuotata',
     'entries' => 'Totale: %s voci',
     'queries' => 'Termini di Ricerca',
     'hits' => 'Visite',
@@ -73,7 +77,7 @@ $LANG_SEARCHRANK_1 = array(
 );
 
 // Messages for the plugin upgrade
-$PLG_searchrank_MESSAGE3002 = $LANG32[9]; // "requires a newer version of Geeklog"
+$PLG_searchrank_MESSAGE3002 = isset($LANG32[9]) ? $LANG32[9] : 'Questo plugin richiede una versione piu recente di Geeklog.';
 
 
 // Localization of the Admin Configuration UI

@@ -1,6 +1,6 @@
-# SearchRank 1.4.0 development roadmap
+# SearchRank 1.4.1 development roadmap
 
-Branch: `develop-1.4.0`. SearchRank 1.3.0 is deployed on Geeklog.net; 1.4.0 remains in development.
+Branch: `develop-1.4.1`. Focus: installer language initialization; prior 1.4.0 acceptance items retained.
 
 ## Admin UX and charts
 - [x] Style CSV export and dashboard return as separate responsive report actions; localize French page-range summary.
@@ -160,3 +160,8 @@ PostgreSQL support is deliberately removed in 1.2.4. SQL installation and upgrad
 - https://github.com/hostellerie/memorandum/blob/main/plugin-development-guide.md
 - https://github.com/hostellerie/memorandum/blob/main/plugin-admin-ux-guidelines.md
 - https://github.com/hostellerie/memorandum/blob/main/seo-measurement-interoperability-guide.md
+
+## 1.4.1 — Geeklog installer compatibility
+- [x] Guard core translation accesses and declare plugin translations global in every bundled locale.
+- [x] Add isolated language scope regression checks to CI.
+- [ ] Validate full Geeklog 2.2.2 → 2.2.3 upgrade on the reduced database copy and verify plugin upgrade completion and preserved history.

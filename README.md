@@ -1,11 +1,11 @@
-# SearchRank 1.4.0
+# SearchRank 1.4.1
 
 **Release candidate · Geeklog search analytics plugin**
 
 SearchRank records internal site-search phrases and provides search rankings, daily activity charts, and administrative reports.
 
 > [!IMPORTANT]
-> **Release candidate:** SearchRank 1.4.0 is under development. Automated checks do not replace functional testing, particularly for legacy upgrades and database maintenance.
+> **Release candidate:** SearchRank 1.4.1 is under development. Automated checks do not replace functional testing, particularly for legacy upgrades and database maintenance.
 
 ## Requirements
 
@@ -18,7 +18,7 @@ SearchRank records internal site-search phrases and provides search rankings, da
 
 ## Installation and upgrades
 
-Download the installable archive from [`dist/searchrank_1.4.0_2.1.3.zip`](dist/searchrank_1.4.0_2.1.3.zip). It contains a top-level `searchrank/` directory.
+Download the installable archive from [`dist/searchrank_1.4.1_2.1.3.zip`](dist/searchrank_1.4.1_2.1.3.zip). It contains a top-level `searchrank/` directory.
 
 1. **Back up** your Geeklog database, SearchRank tables, and existing plugin files.
 2. Install or upgrade using Geeklog's plugin administration tools.
@@ -132,4 +132,8 @@ A site administrator reports a successful SearchRank 1.3.0 → 1.4.0 upgrade wit
 
 ### Stylesheet cache versioning (1.4.0)
 
-Both `admin/css/admin.css` and `admin/css/block.css` use deterministic `?v=1.4.0-<filemtime>` URLs. The plugin currently does not load its own JavaScript asset. Report-page actions include only CSV export; the dashboard remains available in the primary navigation, avoiding duplicated links. Verify CSS refresh on a deployed install without a forced browser refresh.
+Both `admin/css/admin.css` and `admin/css/block.css` use deterministic `?v=1.4.1-<filemtime>` URLs. The plugin currently does not load its own JavaScript asset. Report-page actions include only CSV export; the dashboard remains available in the primary navigation, avoiding duplicated links. Verify CSS refresh on a deployed install without a forced browser refresh.
+
+### 1.4.1 installer compatibility
+
+All bundled locales now tolerate missing Geeklog core translations and publish plugin language/configuration variables globally even when included from a function. No database schema or history changes are needed. Run `php tests/language-smoke.php`; full Geeklog 2.2.2 → 2.2.3 upgrade acceptance is still pending.

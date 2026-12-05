@@ -471,7 +471,7 @@ function plugin_getheadercode_searchrank()
     $assetVersion = function ($filename) use ($assetRoot) {
         $path = $assetRoot . $filename;
         $mtime = is_file($path) ? @filemtime($path) : false;
-        return '1.4.0-' . ($mtime !== false ? (int) $mtime : '0');
+        return '1.4.1-' . ($mtime !== false ? (int) $mtime : '0');
     };
 
     // Include the public ranking block stylesheet only when it is visible.

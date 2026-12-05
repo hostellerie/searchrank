@@ -41,6 +41,10 @@
 * @global array $LANG32
 */
 global $LANG32, $LANG09;
+// The installer can include this file from function scope.
+global $LANG_SEARCHRANK_1, $PLG_searchrank_MESSAGE3002;
+global $LANG_configsections, $LANG_confignames, $LANG_configsubgroups;
+global $LANG_tab, $LANG_fs, $LANG_configselects;
 
 // +---------------------------------------------------------------------------+
 // | Array Format:                                                             |
@@ -52,9 +56,9 @@ global $LANG32, $LANG09;
 $LANG_SEARCHRANK_1 = array(
     'plugin_name' => 'Ordem da Pesquisa de Palavras',
     'title' => 'Mais Pesquisados',
-    'noresults' => $LANG09[70],
+    'noresults' => isset($LANG09[70]) ? $LANG09[70] : 'Nao disponivel ...',
     'clear_link' => 'Limpar Registro da Pesquisa',
-    'conf_link' => 'Editar ConfiguraÁıes',
+    'conf_link' => 'Editar Configura√ß√µes',
     'viewlog_link' => 'Exibir o Registo de Pesquisa',
     'clear_confirm' => 'Tem a Certeza que Quer Limpar o Registo de Pesquisa?',
     'clear_msg' => 'O Registo de Pesquisa foi Limpo',
@@ -62,47 +66,47 @@ $LANG_SEARCHRANK_1 = array(
     'queries' => 'Consultas',
     'hits' => 'Hits',
     'back' => 'Voltar',
-    'prev' => 'P·gina Anterior',
-    'next' => 'PrÛxima P·gina',
-    'info' => 'InformaÁ„o',
-    'admin' => 'Bem-vindo ‡ p·gina de administraÁ„o do Plugin Ordem da Pesquisa de Palavras.',
-    'info_main' => 'Abaixo est„o as opÁıes de configuraÁ„o disponÌveis para este plugin.',
-    'info_log' => 'Abaixo pode ver as consultas de pesquisa que tÍm sido registradas atÈ o momento. Use os botıes na parte inferior da p·gina para navegar pelo registro.',
+    'prev' => 'P√°gina Anterior',
+    'next' => 'Pr√≥xima P√°gina',
+    'info' => 'Informa√ß√£o',
+    'admin' => 'Bem-vindo √† p√°gina de administra√ß√£o do Plugin Ordem da Pesquisa de Palavras.',
+    'info_main' => 'Abaixo est√£o as op√ß√µes de configura√ß√£o dispon√≠veis para este plugin.',
+    'info_log' => 'Abaixo pode ver as consultas de pesquisa que t√™m sido registradas at√© o momento. Use os bot√µes na parte inferior da p√°gina para navegar pelo registro.',
     'stats_headline' => 'Top Ten Search Queries',
     'stats_no_hits' => 'It appears that no one has ever searched for anything, yet.'
 );
 
 // Messages for the plugin upgrade
-$PLG_searchrank_MESSAGE3002 = $LANG32[9]; // "requires a newer version of Geeklog"
+$PLG_searchrank_MESSAGE3002 = isset($LANG32[9]) ? $LANG32[9] : 'Este plugin requer uma versao mais recente do Geeklog.';
 
 
 // Localization of the Admin Configuration UI
 $LANG_configsections['searchrank'] = array(
     'label' => 'Ordem da Pesquisa de Palavras',
-    'title' => 'ConfiguraÁ„o da Ordem da Pesquisa de Palavras'
+    'title' => 'Configura√ß√£o da Ordem da Pesquisa de Palavras'
 );
 
 $LANG_confignames['searchrank'] = array(
     'showstats' => 'Show Top Ten Search Queries In Site Statistics',
     'showblock' => 'Mostrar o Bloco da Ordem da Pesquisa de Palavras',
-    'maxresults' => 'N˙mero de InscriÁıes no Bloco',
+    'maxresults' => 'N√∫mero de Inscri√ß√µes no Bloco',
     'isleftblock' => 'Mostrar Bloco no Lado Esquerdo',
     'ttl' => 'Dias a Manter as Entradas no Registro',
-    'itemsperpage' => 'Itens por P·gina no Exibidor do Registro',
+    'itemsperpage' => 'Itens por P√°gina no Exibidor do Registro',
     'blockorder' => 'Ordem de Posicionamento do Bloco',
-    'rootonly' => 'Mostrar apenas o bloco aos usu·rios do grupo Root'
+    'rootonly' => 'Mostrar apenas o bloco aos usu√°rios do grupo Root'
 );
 
 $LANG_configsubgroups['searchrank'] = array(
-    'sg_main' => 'DefiniÁıes Principais'
+    'sg_main' => 'Defini√ß√µes Principais'
 );
 
 $LANG_tab['searchrank'] = array(
-    'tab_main' => 'DefiniÁıes Principais da Ordem da Pesquisa de Palavras'
+    'tab_main' => 'Defini√ß√µes Principais da Ordem da Pesquisa de Palavras'
 );
 
 $LANG_fs['searchrank'] = array(
-    'fs_main' => 'DefiniÁıes Principais da Ordem da Pesquisa de Palavras'
+    'fs_main' => 'Defini√ß√µes Principais da Ordem da Pesquisa de Palavras'
 );
 
 $LANG_configselects['searchrank'] = array(

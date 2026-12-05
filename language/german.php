@@ -42,6 +42,10 @@
 * @global array $LANG32
 */
 global $LANG32, $LANG09;
+// The installer can include this file from function scope.
+global $LANG_SEARCHRANK_1, $PLG_searchrank_MESSAGE3002;
+global $LANG_configsections, $LANG_confignames, $LANG_configsubgroups;
+global $LANG_tab, $LANG_fs, $LANG_configselects;
 
 // +---------------------------------------------------------------------------+
 // | Array Format:                                                             |
@@ -53,28 +57,28 @@ global $LANG32, $LANG09;
 $LANG_SEARCHRANK_1 = array(
     'plugin_name' => 'Suchwort-Rangliste',
     'title' => 'Am meisten gesucht',
-    'noresults' => $LANG09[70],
-    'clear_link' => 'Suchprotokoll lˆschen',
-    'conf_link' => 'Einstellungen ‰ndern',
+    'noresults' => isset($LANG09[70]) ? $LANG09[70] : 'Nicht verfugbar ...',
+    'clear_link' => 'Suchprotokoll l√∂schen',
+    'conf_link' => 'Einstellungen √§ndern',
     'viewlog_link' => 'Suchprotokoll ansehen',
-    'clear_confirm' => 'Suchprotokoll wirklich lˆschen?',
-    'clear_msg' => 'Das Suchprotokoll wurde gelˆscht',
-    'entries' => 'Insgesamt: %s Eintr‰ge',
+    'clear_confirm' => 'Suchprotokoll wirklich l√∂schen?',
+    'clear_msg' => 'Das Suchprotokoll wurde gel√∂scht',
+    'entries' => 'Insgesamt: %s Eintr√§ge',
     'queries' => 'Suchabfragen',
     'hits' => 'Abfragen',
-    'back' => 'Zur¸ck',
+    'back' => 'Zur√ºck',
     'prev' => 'Vorherige Seite',
-    'next' => 'N‰chste Seite',
+    'next' => 'N√§chste Seite',
     'info' => 'Information',
     'admin' => 'Willkommen auf der Administrations-Seite des Suchwort-Ranglisten-Plugins.',
-    'info_main' => 'Dies sind die Einstellungen, die f¸r dieses Plugin verf¸gbar sind.',
+    'info_main' => 'Dies sind die Einstellungen, die f√ºr dieses Plugin verf√ºgbar sind.',
     'info_log' => 'Hier kannst Du die Suchabfragen sehen, die bisher aufgezeichnet wurden. Mit den Buttons am Ende der Seite kannst Du durch das Protokoll navigieren.',
     'stats_headline' => 'Top Ten der Suchabfragen',
     'stats_no_hits' => 'Es wurden noch keine Suchabfragen aufgezeichnet.'
 );
 
 // Messages for the plugin upgrade
-$PLG_searchrank_MESSAGE3002 = $LANG32[9]; // "requires a newer version of Geeklog"
+$PLG_searchrank_MESSAGE3002 = isset($LANG32[9]) ? $LANG32[9] : 'Dieses Plugin benotigt eine neuere Version von Geeklog.';
 
 
 // Localization of the Admin Configuration UI
@@ -86,12 +90,12 @@ $LANG_configsections['searchrank'] = array(
 $LANG_confignames['searchrank'] = array(
     'showstats' => 'Top Ten-Abfragen in der Statistik anzeigen',
     'showblock' => 'Suchwort-Ranglisten-Block anzeigen',
-    'maxresults' => 'Anzahl Eintr‰ge im Block',
+    'maxresults' => 'Anzahl Eintr√§ge im Block',
     'isleftblock' => 'Block links anzeigen',
-    'ttl' => 'Protokoll-Eintr‰ge aufheben (in Tagen)',
-    'itemsperpage' => 'Eintr‰ge pro Seite in der Protokoll-Anzeige',
+    'ttl' => 'Protokoll-Eintr√§ge aufheben (in Tagen)',
+    'itemsperpage' => 'Eintr√§ge pro Seite in der Protokoll-Anzeige',
     'blockorder' => 'Block-Reihenfolge',
-    'rootonly' => 'Block nur f¸r Root-User anzeigen'
+    'rootonly' => 'Block nur f√ºr Root-User anzeigen'
 );
 
 $LANG_configsubgroups['searchrank'] = array(

@@ -1,4 +1,11 @@
 #####################################################
+Version 1.4.1 - Development (unreleased)
+
+  * Guard missing core language strings during install/upgrade.
+  * Publish language variables globally when loaded from function scope.
+  * Add regression checks for all bundled locales; no database changes.
+
+#####################################################
 Version 1.3.0 - Development (unreleased)
 
   Includes the previously planned 1.2.4 fixes and 1.4.0 reporting roadmap.
